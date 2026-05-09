@@ -1,0 +1,6 @@
+{
+  "name": "McOrder — Fast & Fresh",
+  "description": "Modern, mobile-first ordering experience for McDonald’s with rewards, deals, and real-time delivery tracking.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
